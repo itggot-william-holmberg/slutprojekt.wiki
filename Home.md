@@ -3,7 +3,7 @@ Welcome to the slutprojekt wiki!
 
 
 
-### Funktioner
+# Funktioner
 
 ## INTE INLOGGAD
 
